@@ -1,0 +1,5 @@
+1.Who are the top 5 revenue-generating artists?
+2.What is the most popular music genre by sales?
+3.Which customers have spent the most?
+4.What is the average invoice amount per country?
+5.Which employees have the highest sales?
